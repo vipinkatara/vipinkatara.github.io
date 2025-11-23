@@ -1,0 +1,225 @@
+cv:
+  name: VIPIN KATARA
+  location: Buffalo, NY 14214
+  email: vipinkatara2@gmail.com
+  phone: +1-716-275-0326
+  social_networks:
+    - network: LinkedIn
+      username: vipinkatara
+    - network: GitHub
+      username: vipinkatara
+
+  sections:
+    summary:
+      - Data Scientist with 4+ years of experience designing, building, and deploying end-to-end AI/ML systems on large datasets. Proven expertise in LLMs, NLP, deep learning, and data engineering. Strong foundation in Python, SQL, TensorFlow, PyTorch, and MLOps. Improved model accuracy by 20% and reduced processing latency by 50% through advanced optimization techniques. Excellent communicator with cross-functional collaboration skills.
+
+    experience:
+      - company: University at Buffalo
+        position: Student Assistant
+        location: Buffalo, NY
+        start_date: 2025-09
+        end_date: present
+        date_str: '09/2025 - Present'
+        highlights:
+          - Conducted predictive analytics on **Buffalo Games datasets** to forecast demand, optimize supply planning, and improve operational decision-making.
+          - Built CLIP-based image clustering system that improved pre-sales product categorization accuracy by 5% for puzzle datasets.
+
+      - company: Turing Pvt Ltd
+        position: Delivery Data Scientist - Google Gemini
+        location: CA
+        start_date: 2024-07
+        end_date: 2025-06
+        date_str: '07/2024 - 06/2025'
+        highlights:
+          - Conducted root cause analyses, performance diagnostics, and A/B testing to improve match rates and user satisfaction.
+          - Delivered actionable insights across conversational AI initiatives (Google Gemini).
+          - Collaborated with cross-functional teams (engineering, product, and client delivery) to translate business objectives into measurable AI improvements.
+
+      - company: FiftyFive Technologies Pvt Ltd
+        position: Data Scientist
+        location: HR
+        start_date: 2021-03
+        end_date: 2024-07
+        date_str: '03/2021 - 07/2024'
+        highlights:
+          # - "**QxLab AI – Multimodal LLM**"
+          - "Led a 3-member team to fine-tune LLMs for real-time question answering and summarization, improving model response accuracy by 15%."
+          - "Developed a Large Language Model for question answering and summarization with multimodal capabilities."
+          - "Implemented distributed training for a 72B-parameter model to enhance scalability and performance."
+          - "Trained a contextual mT5 model for machine translation across Hindi, Arabic, and English."
+          # - "**ZipApply – AI-Powered Recruitment Platform**"
+          - "Designed and automated ETL pipelines using HPCC ECL for efficient data ingestion and management."
+          - "Developed OpenAI-based models for resume, cover letter, and email subject recommendations."
+          - "Created APIs and automated workflows for seamless frontend integration."
+          - Optimized data pipelines for 50% faster retrieval and implemented scalable AI solutions.
+          # - "**LoopKitchen Backoffice – Digital Ordering Analytics**"
+          - "Optimized stored procedures with runtime less than 2 seconds, improving backend efficiency."
+          - "Delivered dashboards and reports to technical and non-technical stakeholders."
+          - "Analyzed store performance, identified operational failures, and improved query efficiency by 30%."
+          # - "**Qopla AI Engine – Restaurant Operation**"
+          - "Built AI models for menu engineering, promotional day suggestions, cooking time estimation, and smart staffing."
+          - "Designed interactive dashboards using Looker for real-time operational insights."
+          - "Delivered actionable insights to optimize restaurant performance and staffing decisions."
+
+    education:
+      - institution: University at Buffalo
+        location: Buffalo, NY
+        area: Business Analytics
+        degree: Master of Science
+        end_date: 2026-06
+        highlights:
+          - "GPA: **4.0**/4.0"
+      
+      - institution: Amity School of Engineering and Technology
+        location: Noida, UP
+        area: Computer Science Engineering
+        degree: Bachlor of Technology
+        end_date: 2021-06
+        highlights:
+          - "GPA: **3.07**/4.0"
+
+    skills:
+      - label: Languages & Frameworks
+        details: Python, SQL, FastAPI, Flask, TensorFlow, PyTorch.
+      - label: Machine Learning & AI
+        details: NLP, LLMs, Generative AI, Machine Learning, Deep Learning.
+      - label: Data Engineering & Cloud
+        details: Azure, BigQuery, Databricks, HPCC Systems, Airflow, ETL Pipelines, AWS Lambda, AWS EC2.
+      - label: Tools & Platforms
+        details: Docker, Power BI, Version Control (Git).
+      - label: Core Strengths
+        details: Data Science, Problem Solving, Scalable System Design.
+
+    publications: # Format: Title – Journal, Month/Year
+      - " • A Review of Clustering Algorithms - Comparison of DBSCAN and K-means with Oversampling and t-SNE – Recent Patents on Engineering (Bentham Science Publishers), 02/2021"
+      - " • User Preference Based Mobile Application Recommendation – International Journal of Innovative Technology and Exploring Engineering (IJITEE), 08/2020"
+      - " • Instigating Tensorflow in Machine Learning for Image Recognition – Computer Society of India (CSI), 06/2020"
+    # publications:
+    #   - title: A Review of Clustering Algorithms - Comparison of DBSCAN and K-means with Oversampling and t-SNE
+    #     authors:
+    #       - Vipin Katara
+    #     journal: Recent Patents on Engineering (Bentham Science Publishers)
+    #     date: 2021-02
+    #     doi: 10.2174/1872212115666210208222231
+        
+    #   - title: User Preference Based Mobile Application Recommendation
+    #     authors:
+    #       - Vipin Katara
+    #     journal: International Journal of Innovative Technology and Exploring Engineering (IJITEE)
+    #     date: 2020-08
+    #     doi: 10.1109/TFUZZ.2017.2773020
+
+    #   - title: Instigating Tensorflow in Machine Learning for Image Recognition
+    #     authors:
+    #       - Vipin Katara
+    #     journal: Computer Society of India (CSI)
+    #     date: 2020-06
+
+design:
+  theme: engineeringresumes
+  page:
+    size: a4
+    top_margin: 1.2cm
+    bottom_margin: 1.2cm
+    left_margin: 1.2cm
+    right_margin: 1.2cm
+    show_page_numbering: false
+    show_last_updated_date: false
+  colors:
+    text: rgba(35, 53, 77)
+    name: rgba(35, 53, 77)
+    connections: rgba(35, 53, 77)
+    section_titles: rgba(35, 53, 77)
+    links: rgba(35, 53, 77)
+  text:
+    font_family: Lato # Roboto
+    font_size: 9pt
+    alignment: justified
+    date_and_location_column_alignment: right
+  header:
+    name_font_family: Lato # Roboto
+    name_font_size: 16pt
+    name_bold: true
+    small_caps_for_name: false
+    photo_width: 3.5cm
+    vertical_space_between_name_and_connections: 0.4cm
+    vertical_space_between_connections_and_first_section: 0.4cm
+    horizontal_space_between_connections: 0.4cm
+    connections_font_family: Lato # Roboto
+    separator_between_connections: '|'
+    use_icons_for_connections: false
+    make_connections_links: true
+    alignment: center
+  section_titles:
+    type: with-full-line
+    font_family: Lato # Roboto
+    font_size: 1.2em
+    bold: true
+    small_caps: true
+    vertical_space_above: 0.3cm
+    vertical_space_below: 0.2cm
+  entries:
+    date_and_location_width: 3cm
+    left_and_right_margin: 0cm
+    horizontal_space_between_columns: 0.1cm
+    vertical_space_between_entries: 0.8em
+    allow_page_break_in_sections: true
+    allow_page_break_in_entries: true
+    short_second_row: true
+    show_time_spans_in: []
+  highlights:
+    bullet: •
+    nested_bullet: '-'
+    top_margin: 0.18cm
+    left_margin: 0.3cm
+    vertical_space_between_highlights: 0.17cm
+    horizontal_space_between_bullet_and_highlight: 0.4em
+    summary_left_margin: 1cm
+  entry_types:
+    one_line_entry:
+      template: '**LABEL:** DETAILS'
+    education_entry:
+      main_column_first_row_template: '**DEGREE**, **INSTITUTION**, AREA'
+      degree_column_template: ''
+      degree_column_width: 1cm
+      main_column_second_row_template: |-
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column_template: |-
+        LOCATION
+        DATE
+    normal_entry:
+      main_column_first_row_template: '**NAME**'
+      main_column_second_row_template: |-
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column_template: |-
+        LOCATION
+        DATE
+    experience_entry:
+      main_column_first_row_template: |-
+        **COMPANY**
+        POSITION
+      main_column_second_row_template: |-
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column_template: |-
+        LOCATION
+        DATE
+    publication_entry:
+      main_column_first_row_template: '**TITLE** – JOURNAL, DATE'
+      main_column_second_row_template: ' ' # AUTHORS
+      main_column_second_row_without_journal_template: ' '
+      main_column_second_row_without_url_template: ' '
+      date_and_location_column_template: ''
+
+locale:
+  language: en
+  phone_number_format: international
+  date_template: MONTH_IN_TWO_DIGITS/YEAR
+  month: month
+  months: months
+  year: year
+  years: years
+  present: Present
+  to: '-'
